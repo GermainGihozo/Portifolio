@@ -1,14 +1,11 @@
 import React from "react";
-import { BrowserRouter as Router } from "react-router-dom";
-import VerticalPortfolio from "./components/VerticalPortfolio";
+import Portfolio from "./components/Portfolio";
 
 function App() {
   return (
-    <Router>
-      <div className="font-Poppins">
-        <VerticalPortfolio />
-      </div>
-    </Router>
+    <div className="font-sans">
+      <Portfolio />
+    </div>
   );
 }
 
