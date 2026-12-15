@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send, Loader, CheckCircle, XCircle, Download } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaGithub } from 'react-icons/fa';
 import emailjs from '@emailjs/browser';
 
 const Contact = ({ darkMode }) => {
@@ -42,11 +42,6 @@ const Contact = ({ darkMode }) => {
       icon: FaGithub,
       label: 'GitHub',
       url: 'https://github.com/GermainGihozo'
-    },
-    {
-      icon: FaLinkedin,
-      label: 'LinkedIn',
-      url: 'https://linkedin.com'
     }
   ];
 

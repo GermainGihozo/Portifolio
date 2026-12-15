@@ -1,13 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Download, ArrowRight } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaGithub } from 'react-icons/fa';
 import profileImage from '../assets/WhatsApp Image 2025-05-30 at 12.15.53_18082a4e.jpg';
 
 const Hero = ({ darkMode, scrollToSection }) => {
   const socialLinks = [
     { icon: FaGithub, url: 'https://github.com/GermainGihozo', label: 'GitHub' },
-    { icon: FaLinkedin, url: 'https://linkedin.com', label: 'LinkedIn' },
     { icon: Mail, url: 'mailto:gihozondahayogermain@gmail.com', label: 'Email' },
   ];
 

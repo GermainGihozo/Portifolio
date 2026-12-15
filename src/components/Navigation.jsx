@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Sun, Moon, Mail } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaGithub } from 'react-icons/fa';
 
 const Navigation = ({ activeSection, scrollToSection, darkMode, toggleTheme }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -32,7 +32,6 @@ const Navigation = ({ activeSection, scrollToSection, darkMode, toggleTheme }) =
 
   const socialLinks = [
     { icon: FaGithub, url: 'https://github.com/GermainGihozo', label: 'GitHub' },
-    { icon: FaLinkedin, url: 'https://linkedin.com', label: 'LinkedIn' },
     { icon: Mail, url: 'mailto:gihozondahayogermain@gmail.com', label: 'Email' },
   ];
 
