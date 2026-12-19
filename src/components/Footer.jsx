@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Heart, Mail, Phone } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 
 const Footer = ({ darkMode, scrollToSection }) => {
@@ -127,12 +127,9 @@ const Footer = ({ darkMode, scrollToSection }) => {
 
         {/* Bottom Bar */}
         <div className={`pt-8 border-t ${darkMode ? 'border-stone-800' : 'border-stone-200'}`}>
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+          <div className="flex flex-col md:flex-row justify-center items-center">
             <p className={`text-sm ${darkMode ? 'text-stone-400' : 'text-stone-600'}`}>
               © {currentYear} Germain Igihozo. All rights reserved.
-            </p>
-            <p className={`text-sm flex items-center ${darkMode ? 'text-stone-400' : 'text-stone-600'}`}>
-              Built with <Heart size={14} className="mx-1 text-emerald-500" /> using React & Tailwind CSS
             </p>
           </div>
         </div>
