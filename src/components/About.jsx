@@ -92,30 +92,38 @@ const About = ({ darkMode }) => {
             className="space-y-6"
           >
             <div>
-              <h3 className={`text-2xl md:text-3xl font-bold mb-4 ${darkMode ? 'text-white' : 'text-stone-900'}`}>
-                Software Developer & IT Professional based in Rwanda
+              <h3 className={`text-2xl md:text-3xl font-bold mb-6 ${darkMode ? 'text-white' : 'text-stone-900'}`}>
+                Building software that makes a difference
               </h3>
               <p className={`text-base md:text-lg leading-relaxed mb-4 ${darkMode ? 'text-stone-400' : 'text-stone-600'}`}>
-                I am a Software Developer and IT Professional with a Bachelor's degree in Information Technology. 
-                My passion lies in building practical digital solutions that solve real-world problems and leveraging 
-                technology to create meaningful impact.
+                I'm a Software Developer and IT Professional with a Bachelor's degree in Information Technology from Rwanda. 
+                My journey in tech is driven by a simple belief: technology should solve real problems and create meaningful impact.
               </p>
               <p className={`text-base md:text-lg leading-relaxed mb-4 ${darkMode ? 'text-stone-400' : 'text-stone-600'}`}>
-                With expertise spanning full-stack web development, mobile applications, artificial intelligence, 
-                blockchain technology, and IT infrastructure management, I bring a comprehensive approach to technology projects.
+                From full-stack web applications to AI-powered systems, from blockchain solutions to IT infrastructure 
+                management—I bring a versatile skill set and hands-on experience to every project. Currently working as 
+                a trainer at CBK Kabaya TSS, teaching Machine Learning, Cloud Computing, and IoT, while continuing to 
+                deliver freelance software development and graphic design solutions.
               </p>
               <p className={`text-base md:text-lg leading-relaxed ${darkMode ? 'text-stone-400' : 'text-stone-600'}`}>
-                Currently serving as an IT Manager at RASA, I combine hands-on development experience with practical 
-                IT operations knowledge. I'm committed to continuous learning and staying current with emerging technologies.
+                When I'm not coding, you'll find me exploring emerging technologies, contributing to tech communities, 
+                or mentoring aspiring developers. I'm always open to exciting opportunities and collaborations.
               </p>
             </div>
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 py-6">
               {stats.map((stat, index) => (
-                <div
+                <motion.div
                   key={index}
-                  className={`text-center p-4 rounded-xl ${darkMode ? 'bg-stone-800' : 'bg-stone-50'}`}
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.1 }}
+                  whileHover={{ scale: 1.05 }}
+                  className={`text-center p-4 rounded-xl transition-all duration-300 ${
+                    darkMode ? 'bg-stone-800 hover:bg-stone-800/70' : 'bg-stone-50 hover:bg-stone-100'
+                  }`}
                 >
                   <p className="text-3xl font-bold bg-gradient-to-r from-emerald-500 to-teal-600 bg-clip-text text-transparent mb-1">
                     {stat.value}
@@ -123,7 +131,7 @@ const About = ({ darkMode }) => {
                   <p className={`text-sm ${darkMode ? 'text-stone-400' : 'text-stone-600'}`}>
                     {stat.label}
                   </p>
-                </div>
+                </motion.div>
               ))}
             </div>
 
@@ -150,15 +158,17 @@ const About = ({ darkMode }) => {
             </div>
 
             {/* CTA Button */}
-            <a
+            <motion.a
               href="https://drive.google.com/file/d/1GVQeo-TlJR7_rmmnknLGKfRmIACwzk2j/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center space-x-2 px-8 py-3.5 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white rounded-full font-medium text-base transition-all duration-300 shadow-lg hover:shadow-xl"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="inline-flex items-center space-x-2 px-8 py-3.5 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white rounded-2xl font-semibold text-base transition-all duration-300 shadow-lg hover:shadow-xl"
             >
               <Download size={18} />
-              <span>Download CV</span>
-            </a>
+              <span>Download my CV</span>
+            </motion.a>
           </motion.div>
         </div>
       </div>

@@ -1,32 +1,34 @@
 export const experienceData = [
   {
     id: 1,
-    role: "IT Manager",
-    company: "RASA",
-    location: "Rwanda",
-    period: "Present",
+    role: "Trainer - ML, Cloud Computing & IoT",
+    company: "CBK Kabaya TSS",
+    location: "Jomba Sector, Nyabihu District",
+    period: "4 months (Present)",
     type: "Full-time",
-    description: "Leading IT operations and infrastructure management, overseeing system administration, technical support, and digital transformation initiatives.",
+    description: "Teaching and training students in advanced technology topics including Machine Learning, Cloud Computing, and IoT system installation and development.",
     responsibilities: [
-      "Managing IT infrastructure and systems",
-      "Overseeing technical support operations",
-      "Implementing digital solutions",
-      "Coordinating IT projects and initiatives"
+      "Teaching Machine Learning concepts and applications",
+      "Training students in Cloud Computing technologies",
+      "IoT system installation and development instruction",
+      "Curriculum development and lesson planning",
+      "Hands-on practical training and project supervision"
     ]
   },
   {
     id: 2,
-    role: "IT Specialist",
-    company: "RP Ngoma College",
-    location: "Ngoma, Rwanda",
-    period: "Previous Role",
-    type: "Full-time",
-    description: "Provided comprehensive IT support including hardware maintenance, network administration, and technical assistance to staff and students.",
+    role: "Freelance Software Developer & Graphics Designer",
+    company: "Self-Employed",
+    location: "Rwanda",
+    period: "2 years",
+    type: "Freelance",
+    description: "Provided software development and graphic design services to various clients, creating custom web applications, mobile solutions, and visual content.",
     responsibilities: [
-      "Computer hardware maintenance and troubleshooting",
-      "Network administration and support",
-      "Technical documentation and training",
-      "Software installation and configuration"
+      "Developing custom web and mobile applications",
+      "Creating graphics and visual designs for clients",
+      "UI/UX design and implementation",
+      "Client consultation and project management",
+      "Delivering end-to-end digital solutions"
     ]
   },
   {
@@ -34,14 +36,15 @@ export const experienceData = [
     role: "ICT Intern",
     company: "Gicumbi District - ICT Department",
     location: "Gicumbi, Rwanda",
-    period: "7 weeks",
+    period: "7 weeks (2023) + 7 weeks (2024)",
     type: "Internship",
-    description: "Completed ICT attachment program focusing on government IT systems, digital services, and community technology initiatives.",
+    description: "Completed two ICT attachment programs focusing on government IT systems, digital services, networking, and hardware maintenance.",
     responsibilities: [
+      "Computer hardware maintenance and troubleshooting",
+      "Network administration and configuration",
       "Supporting district ICT operations",
       "Assisting with digital service delivery",
-      "Hardware and software support",
-      "Learning government IT practices"
+      "Technical support for staff and systems"
     ]
   }
 ];
@@ -63,16 +66,18 @@ export const educationData = [
   },
   {
     id: 2,
-    degree: "IT Studies",
-    institution: "RP/IPRC Ngoma College",
+    degree: "Advanced Diploma (A1) in IT",
+    institution: "RP/IPRC Ngoma College - IT Department",
     location: "Ngoma, Rwanda",
-    period: "Previous",
-    description: "Foundation studies in information technology covering programming, computer systems, and technical support.",
+    period: "Completed",
+    description: "Advanced diploma in Information Technology focusing on IT systems, programming, networking, and technical support.",
     highlights: [
       "Programming Fundamentals",
       "Computer Systems",
       "Technical Support",
-      "Web Development"
+      "Web Development",
+      "Networking",
+      "Hardware Maintenance"
     ]
   }
 ];

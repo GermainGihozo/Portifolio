@@ -96,8 +96,8 @@ const Hero = ({ darkMode, scrollToSection }) => {
               </h1>
               
               <p className={`text-lg md:text-xl leading-relaxed ${darkMode ? 'text-stone-400' : 'text-stone-600'} max-w-2xl`}>
-                Full-stack developer and IT professional from Rwanda, passionate about turning ideas into 
-                real-world solutions using modern tech.
+                Trainer and full-stack developer from Rwanda, passionate about teaching emerging technologies and 
+                turning ideas into real-world solutions using modern tech.
               </p>
             </motion.div>
 
@@ -118,8 +118,8 @@ const Hero = ({ darkMode, scrollToSection }) => {
               <div className={`flex items-center space-x-2 px-4 py-2 rounded-xl ${darkMode ? 'bg-stone-900/50' : 'bg-white/80'} backdrop-blur-sm`}>
                 <Coffee size={20} className="text-emerald-500" />
                 <div>
-                  <p className={`text-xs ${darkMode ? 'text-stone-500' : 'text-stone-500'}`}>Experience in</p>
-                  <p className={`text-sm font-semibold ${darkMode ? 'text-white' : 'text-stone-900'}`}>IT Management</p>
+                  <p className={`text-xs ${darkMode ? 'text-stone-500' : 'text-stone-500'}`}>Experience</p>
+                  <p className={`text-sm font-semibold ${darkMode ? 'text-white' : 'text-stone-900'}`}>2+ Years</p>
                 </div>
               </div>
             </motion.div>

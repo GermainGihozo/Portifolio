@@ -64,7 +64,7 @@ const Projects = ({ darkMode }) => {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-emerald-500 to-teal-600 mx-auto rounded-full" />
           <p className={`mt-6 text-lg ${darkMode ? 'text-stone-400' : 'text-stone-600'} max-w-3xl mx-auto`}>
-            A showcase of my work across web development, AI/ML, blockchain, and IT infrastructure.
+            Real-world projects across web development, AI/ML, blockchain, and IT infrastructure
           </p>
         </motion.div>
 
@@ -112,8 +112,9 @@ const Projects = ({ darkMode }) => {
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ delay: index * 0.1 }}
                   onClick={() => setSelectedProject(project)}
+                  whileHover={{ scale: 1.05, y: -5 }}
                   className={`group cursor-pointer rounded-2xl overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl ${
-                    darkMode ? 'bg-stone-800 hover:bg-stone-800/70' : 'bg-white hover:bg-stone-50'
+                    darkMode ? 'bg-stone-800' : 'bg-white'
                   }`}
                 >
                   {/* Project Image or Placeholder */}

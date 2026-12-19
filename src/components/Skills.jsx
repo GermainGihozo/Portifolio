@@ -38,7 +38,7 @@ const Skills = ({ darkMode }) => {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-emerald-500 to-teal-600 mx-auto rounded-full" />
           <p className={`mt-6 text-lg ${darkMode ? 'text-stone-400' : 'text-stone-600'} max-w-3xl mx-auto`}>
-            A comprehensive skill set spanning software development, IT infrastructure, emerging technologies, and design.
+            Expertise across software development, IT infrastructure, emerging technologies, and design
           </p>
         </motion.div>
 

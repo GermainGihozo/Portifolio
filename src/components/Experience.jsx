@@ -39,7 +39,7 @@ const Experience = ({ darkMode }) => {
                 <Briefcase className={darkMode ? 'text-emerald-400' : 'text-emerald-600'} size={24} />
               </div>
               <h3 className={`text-2xl font-bold ${darkMode ? 'text-white' : 'text-stone-900'}`}>
-                Professional Experience
+                Experience
               </h3>
             </motion.div>
 
@@ -55,13 +55,6 @@ const Experience = ({ darkMode }) => {
                     darkMode ? 'bg-stone-900 border border-stone-800' : 'bg-white border border-stone-100'
                   }`}
                 >
-                  {/* Timeline Connector */}
-                  {index < experienceData.length - 1 && (
-                    <div className={`absolute left-8 top-full w-0.5 h-6 ${
-                      darkMode ? 'bg-stone-800' : 'bg-stone-200'
-                    }`} />
-                  )}
-
                   <div className="flex items-start justify-between mb-3">
                     <div className="flex-1">
                       <h4 className={`text-xl font-bold mb-1 ${darkMode ? 'text-white' : 'text-stone-900'}`}>

@@ -7,6 +7,7 @@ import Projects from './Projects';
 import Experience from './Experience';
 import Services from './Services';
 import Contact from './Contact';
+import Footer from './Footer';
 
 const Portfolio = () => {
   const [darkMode, setDarkMode] = useState(() => {
@@ -82,17 +83,9 @@ const Portfolio = () => {
         <Contact darkMode={darkMode} />
       </main>
 
-      {/* Footer */}
-      <footer className={`lg:ml-72 py-8 px-6 border-t ${darkMode ? 'bg-stone-900 border-stone-800 text-stone-400' : 'bg-white border-stone-200 text-stone-600'}`}>
-        <div className="max-w-7xl mx-auto text-center">
-          <p className="text-sm">
-            © {new Date().getFullYear()} IGIHOZO Ndahayo Germain. All rights reserved.
-          </p>
-          <p className="text-xs mt-2">
-            Built with React, Tailwind CSS, and Framer Motion
-          </p>
-        </div>
-      </footer>
+      <div className="lg:ml-72">
+        <Footer darkMode={darkMode} scrollToSection={scrollToSection} />
+      </div>
     </div>
   );
 };
