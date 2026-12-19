@@ -4,6 +4,7 @@ import { ExternalLink, AlertCircle, CheckCircle, Clock } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 import { projectsData, categories } from '../data/projectsData';
 import patientPayImg from '../assets/Projects/Patient Pay System.png';
+import safariCelebImg from '../assets/Projects/Safari Celeb Tours.png';
 
 const Projects = ({ darkMode }) => {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -42,6 +43,7 @@ const Projects = ({ darkMode }) => {
   const getProjectImage = (image) => {
     if (!image) return null;
     if (image === 'Patient Pay System.png') return patientPayImg;
+    if (image === 'Safari Celeb Tours.png') return safariCelebImg;
     return null;
   };
 

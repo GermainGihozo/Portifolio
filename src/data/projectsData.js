@@ -131,7 +131,7 @@ export const projectsData = [
     ],
     category: "Web Development",
     status: "completed",
-    image: null,
+    image: "Safari Celeb Tours.png",
     github: null,
     demo: null
   },
