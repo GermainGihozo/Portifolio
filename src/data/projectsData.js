@@ -115,27 +115,6 @@ export const projectsData = [
   },
   {
     id: 6,
-    title: "Duhigure",
-    shortDesc: "Docker-based platform for digital services.",
-    overview: "Duhigure is a containerized digital platform built with Docker for scalable deployment and microservices architecture.",
-    problem: "Need for a scalable, easily deployable platform that can run consistently across different environments.",
-    solution: "Architected a Docker-based platform with containerized services for improved scalability and deployment efficiency.",
-    contribution: "Designed the Docker architecture, configured containers, and implemented CI/CD pipeline.",
-    technologies: ["Docker", "Node.js", "Docker Compose", "Nginx"],
-    features: [
-      "Containerized microservices",
-      "Scalable architecture",
-      "Easy deployment",
-      "Service isolation"
-    ],
-    category: "IT Infrastructure",
-    status: "in-progress",
-    image: null,
-    github: null,
-    demo: null
-  },
-  {
-    id: 7,
     title: "Safari-Celeb Tours",
     shortDesc: "Tourism website for safari and tour bookings.",
     overview: "A modern, responsive tourism website showcasing safari packages and tour services with online booking capabilities.",
@@ -157,7 +136,7 @@ export const projectsData = [
     demo: null
   },
   {
-    id: 8,
+    id: 7,
     title: "Eden Terrace",
     shortDesc: "Property management web application.",
     overview: "Eden Terrace is a property management platform for listing, searching, and managing real estate properties.",
@@ -179,7 +158,7 @@ export const projectsData = [
     demo: null
   },
   {
-    id: 9,
+    id: 8,
     title: "Sales & Customer Behavior Analysis",
     shortDesc: "Data mining project using customer segmentation and association rules.",
     overview: "A comprehensive data warehousing and data mining project that analyzes sales patterns and customer behavior to provide business intelligence insights.",
@@ -201,7 +180,7 @@ export const projectsData = [
     demo: null
   },
   {
-    id: 10,
+    id: 9,
     title: "DevOps Service",
     shortDesc: "Containerized development environment with Docker and Minikube.",
     overview: "A DevOps infrastructure project demonstrating containerization, orchestration, and deployment automation using modern DevOps tools.",
@@ -223,7 +202,7 @@ export const projectsData = [
     demo: null
   },
   {
-    id: 11,
+    id: 10,
     title: "Adaptive Learning Platform",
     shortDesc: "Proposed ML-powered educational platform with personalized learning paths.",
     overview: "An intelligent educational platform concept that uses machine learning to identify student misconceptions and recommend personalized exercises and learning materials.",

@@ -112,7 +112,7 @@ const Hero = ({ darkMode, scrollToSection }) => {
                 <Code size={20} className="text-emerald-500" />
                 <div>
                   <p className={`text-xs ${darkMode ? 'text-stone-500' : 'text-stone-500'}`}>Working on</p>
-                  <p className={`text-sm font-semibold ${darkMode ? 'text-white' : 'text-stone-900'}`}>11+ Projects</p>
+                  <p className={`text-sm font-semibold ${darkMode ? 'text-white' : 'text-stone-900'}`}>10+ Projects</p>
                 </div>
               </div>
               <div className={`flex items-center space-x-2 px-4 py-2 rounded-xl ${darkMode ? 'bg-stone-900/50' : 'bg-white/80'} backdrop-blur-sm`}>
