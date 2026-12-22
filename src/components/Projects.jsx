@@ -5,6 +5,12 @@ import { FaGithub } from 'react-icons/fa';
 import { projectsData, categories } from '../data/projectsData';
 import patientPayImg from '../assets/Projects/Patient Pay System.png';
 import safariCelebImg from '../assets/Projects/Safari Celeb Tours.png';
+import smartSavingImg from '../assets/Projects/Smart saving track.png';
+import niceGardenImg from '../assets/Projects/Nice Garden Hotel.png';
+import spotifyCloneImg from '../assets/Projects/spotify_clone.png';
+import himshopImg from '../assets/Projects/Himshop Online.png';
+import portfolioImg from '../assets/Projects/portfolio.png';
+import hblabImg from '../assets/Projects/hblab.png';
 
 const Projects = ({ darkMode }) => {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -44,6 +50,12 @@ const Projects = ({ darkMode }) => {
     if (!image) return null;
     if (image === 'Patient Pay System.png') return patientPayImg;
     if (image === 'Safari Celeb Tours.png') return safariCelebImg;
+    if (image === 'Smart saving track.png') return smartSavingImg;
+    if (image === 'Nice Garden Hotel.png') return niceGardenImg;
+    if (image === 'spotify_clone.png') return spotifyCloneImg;
+    if (image === 'Himshop Online.png') return himshopImg;
+    if (image === 'portfolio.png') return portfolioImg;
+    if (image === 'hblab.png') return hblabImg;
     return null;
   };
 
