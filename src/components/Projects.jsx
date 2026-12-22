@@ -11,6 +11,10 @@ import spotifyCloneImg from '../assets/Projects/spotify_clone.png';
 import himshopImg from '../assets/Projects/Himshop Online.png';
 import portfolioImg from '../assets/Projects/portfolio.png';
 import hblabImg from '../assets/Projects/hblab.png';
+import transitGuardImg from '../assets/TransitGuard.png';
+import certiChainImg from '../assets/CertiChain BioVerify.png';
+import aiWeatherImg from '../assets/AI Weather Advisory System.png';
+import edenTerraceImg from '../assets/Eden Terrace.png';
 
 const Projects = ({ darkMode }) => {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -56,6 +60,10 @@ const Projects = ({ darkMode }) => {
     if (image === 'Himshop Online.png') return himshopImg;
     if (image === 'portfolio.png') return portfolioImg;
     if (image === 'hblab.png') return hblabImg;
+    if (image === 'TransitGuard.png') return transitGuardImg;
+    if (image === 'CertiChain BioVerify.png') return certiChainImg;
+    if (image === 'AI Weather Advisory System.png') return aiWeatherImg;
+    if (image === 'Eden Terrace.png') return edenTerraceImg;
     return null;
   };
 

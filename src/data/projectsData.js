@@ -19,7 +19,7 @@ export const projectsData = [
     ],
     category: "Software Engineering",
     status: "completed",
-    image: null,
+    image: "TransitGuard.png",
     github: null,
     demo: null
   },
@@ -42,7 +42,7 @@ export const projectsData = [
     ],
     category: "IoT & Blockchain",
     status: "completed",
-    image: null,
+    image: "CertiChain BioVerify.png",
     github: null,
     demo: null
   },
@@ -65,7 +65,7 @@ export const projectsData = [
     ],
     category: "AI & Machine Learning",
     status: "completed",
-    image: null,
+    image: "AI Weather Advisory System.png",
     github: null,
     demo: null
   },
@@ -153,7 +153,7 @@ export const projectsData = [
     ],
     category: "Web Development",
     status: "completed",
-    image: null,
+    image: "Eden Terrace.png",
     github: null,
     demo: null
   },
